@@ -16,4 +16,4 @@ Key features of this chatbot architecture include:
 2. Navigate to your project directory.
 3. Run the script using the following command:
    ```bash
-   python chatbot.py
+   python project#1.py
